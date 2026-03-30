@@ -1,0 +1,35 @@
+.login-card {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.3s ease;
+}
+
+.login-card:hover {
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+.primary-btn {
+  background-color: #0A1A2F;
+  color: white;
+  padding: 12px;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  width: 100%;
+  transition: opacity 0.3s ease;
+}
+
+.primary-btn:hover {
+  opacity: 0.9;
+}
+
+.google-btn {
+  border: 1px solid #e5e7eb; /* gray-200 */
+  padding: 12px;
+  border-radius: 0.5rem;
+  width: 100%;
+  color: #374151; /* gray-700 */
+  transition: background 0.3s ease;
+}
+
+.google-btn:hover {
+  background-color: #f9fafb; /* gray-50 */
+}
